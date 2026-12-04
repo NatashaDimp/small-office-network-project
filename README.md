@@ -24,7 +24,7 @@ The router is the gateway (192.168.10.1). The router, switch, server and printer
 | LAP1, LAP2 | 192.168.10.103, .102 | DHCP |
 | Office-AP1 (access point) | none needed | Layer 2 device |
 
-The full device list, with switch ports, is in [docs/device-inventory.md](docs/device-inventory.md).
+The full device list, with switch ports, is in.
 
 ## Testing
 
@@ -50,15 +50,7 @@ I broke the network on purpose five ways, then found and fixed each fault:
 4. Wireless connection failure
 5. Printer on the wrong network
 
-The steps for each one are in [docs/troubleshooting-playbook.md](docs/troubleshooting-playbook.md).
-
-## Repository contents
-
-```
-docs/       network documentation (PDF), device inventory, troubleshooting playbook
-```
-
-The main write-up is [docs/network-documentation.pdf](docs/network-documentation.pdf).
+The steps for each one are in 
 
 ## Tools used
 
